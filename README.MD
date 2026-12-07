@@ -56,7 +56,7 @@
 ## 🚀 Инструкция по запуску
 - Склонируйте репозиторий 
 ```bash
-git clone ...
+git clone https://github.com/ITProger123/HW1-Cars_price_prediction.git
 ```
 - Создайте виртуальное окружение (версия Python 3.11)
 ```bash
